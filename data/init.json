@@ -1,0 +1,693 @@
+[
+  {
+  "id": "1",
+  "title" : "Si tu manges beaucoup de sucreries :",
+  "category" : "doctor",
+  "reponse1" : "tu auras de belles dents",
+  "reponse2" : "tu auras des caries",
+  "reponse3" : "tu auras une haleine fraiche",
+  "valide" : "2"
+  },
+  {
+  "id": "2",
+  "title" : "Combien faut-il boire d'eau par jour?",
+  "category" : "doctor",
+  "reponse1" : "1L",
+  "reponse2" : "2L",
+  "reponse3" : "8L",
+  "valide" : "2"
+  },
+{
+"id": "3",
+"title" : "Le matin je dois :",
+"category" : "doctor",
+"reponse1" : "Prendre un petit déjeuner",
+"reponse2" : "Regarder la TV",
+"valide" : "1"
+},
+  {
+  "id": "4",
+  "title" : "Arpès avoir mangé des fruits,",
+  "category" : "doctor",
+  "reponse1" : "Je brosse mes dents",
+  "reponse2" : "Je ne les brosse pas",
+  "valide" : "1"
+  },
+  {
+  "id": "5",
+  "title" : "Les pommes font-elles grossir?",
+  "category" : "doctor",
+  "reponse1" : "Oui",
+  "reponse2" : "Non",
+  "valide" : "2"
+},
+{
+  "id": "6",
+  "title" : "Peut-on tomber malade si on ne dort pas?",
+  "category" : "doctor",
+  "reponse1" : "Oui",
+  "reponse2" : "Non",
+  "valide" : "1"
+  },
+{
+  "id": "7",
+  "title" : "Quelle est la durée normale de sommeil?",
+  "category" : "doctor",
+  "reponse1" : "4h",
+  "reponse2" : "9h",
+  "reponse3" : "15h",
+  "valide" : "2"
+  },
+{
+  "id": "8",
+  "title" : "Je dois me brosser les dents :",
+  "category" : "doctor",
+  "reponse1" : "1 fois par jour",
+  "reponse2" : "2-3 fois par jour",
+  "reponse3" : "20 fois par jour",
+  "valide" : "2"
+  },
+{
+  "id": "9",
+  "title" : "A quel moment tu dois te laver les mains?",
+  "category" : "doctor",
+  "reponse1" : "avant et après le repas",
+  "reponse2" : "au réveil",
+  "reponse3" : "avant de dormir",
+  "valide" : "1"
+  },
+{
+  "id": "10",
+  "title" : "Je me lave les mains avec",
+  "category" : "doctor",
+  "reponse1" : "De l'eau",
+  "reponse2" : "De l'eau et du savon",
+  "valide" : "2"
+  },
+{
+  "id": "11",
+  "title" : "Pour la santé quels aliments faut-il éviter?",
+  "category" : "doctor",
+  "reponse1" : "les aliments verts",
+  "reponse2" : "les légumes",
+  "reponse3" : "les aliments trop sucrés",
+  "valide" : "3"
+  },
+{
+  "id": "12",
+  "title" : "Combien de fruits et légumes doit-on consommer par jour?",
+  "category" : "doctor",
+  "reponse1" : "10 fruits",
+  "reponse2" : "5 fruits",
+  "reponse3" : "2 fruits",
+  "valide" : "2"
+  },
+{
+  "id": "13",
+  "title" : "Le soda est-il bon pour ta santé?",
+  "category" : "doctor",
+  "reponse1" : "Oui",
+  "reponse2" : "Non",
+  "valide" : "2"
+  },
+{
+  "id": "14",
+  "title" : "Qu'est ce qui est sale pour toi ?",
+  "category" : "doctor",
+  "reponse1" : "les ordures",
+  "reponse2" : "le cabinet du dentiste",
+  "valide" : "1"
+  },
+{
+  "id": "15",
+  "title" : "Qu'est-ce qui est propre pour toi?",
+  "category" : "doctor",
+  "reponse1" : "Les toilettes",
+  "reponse2" : "Une chambre d'hopital",
+  "valide" : "2"
+  },
+{
+  "id": "16",
+  "title" : "Un plat de frites est :",
+  "category" : "doctor",
+  "reponse1" : "Gras",
+  "reponse2" : "Sucré",
+  "reponse3" : "Acide",
+  "valide" : "1"
+  },
+{
+  "id": "17",
+  "title" : "Qu'est-ce qui est le mieux pour ta santé?",
+  "category" : "doctor",
+  "reponse1" : "Un hamburger",
+  "reponse2" : "Une salade",
+  "valide" : "2"
+  },
+{
+  "id": "18",
+  "title" : "Tu as fini de te moucher, qu'est ce que tu fais de ton mouchoir?",
+  "category" : "doctor",
+  "reponse1" : "Tu le donnes à ton camarade",
+  "reponse2" : "Tu le manges",
+  "reponse3" : "Tu le jettes",
+  "valide" : "3"
+  },
+{
+  "id": "19",
+  "title" : "Je peux partager mon gouter avec mes camarades?",
+  "category" : "doctor",
+  "reponse1" : "Oui",
+  "reponse2" : "Non",
+  "valide" : "1"
+  },
+  {
+  "id": "20",
+  "title" : "Quand il fait beau c'est mieux de :",
+  "category" : "doctor",
+  "reponse1" : "Regarder la TV",
+  "reponse2" : "Sortir me promener",
+  "valide" : "2"
+  },
+
+{
+  "id": "21",
+  "title" : "Que se passe-t-il si on ne nettoie pas une ville ?",
+  "category" : "forest",
+  "reponse1" : "Rien",
+  "reponse2" : "La ville devient sale et triste",
+  "reponse3" : "La forêt deviendra rose",
+  "valide" : "2"
+  },
+  {
+  "id": "22",
+  "title" : "Que peux-tu faire en ville pour protéger la nature ?",
+  "category" : "forest",
+  "reponse1" : "Trier tes déchets",
+  "reponse2" : "Cracher ou jeter ton chewing-gum par terre",
+  "reponse3" : "Jeter tes papiers dans la rue",
+  "valide" : "1"
+  },
+  {
+  "id": "23",
+  "title" : "Si tu jettes ton chewing-gum par terre, combien de temps va-t-il polluer ?",
+  "category" : "forest",
+  "reponse1" : "5 jours",
+  "reponse2" : "5 ans",
+  "reponse3" : "50 ans",
+  "valide" : "2"
+  },
+  {
+  "id": "24",
+  "title" : "Quels animaux voit-on lorsque la ville est sale ?",
+  "category" : "forest",
+  "reponse1" : "Les vaches",
+  "reponse2" : "Les rats",
+  "reponse3" : "Les cochons",
+  "valide" : "2"
+  },
+  {
+  "id": "25",
+  "title" : "Que signifie ce logo ?",
+  "category" : "forest",
+  "reponse1" : "Ne pas jeter",
+  "reponse2" : "Produit recyclable",
+  "reponse3" : "Rond-point",
+  "valide" : "2"
+},
+  {
+  "id": "26",
+  "title" : "Combien de déchets jette-tu par jour ?",
+  "category" : "forest",
+  "reponse1" : "1 kilo",
+  "reponse2" : "10 kilos",
+  "reponse3" : "100 kilos",
+  "valide" : "2"
+  },
+  {
+  "id": "27",
+  "title" : "Où doit-on jeter les sacs plastiques ?",
+  "category" : "forest",
+  "reponse1" : "Dans la poubelle jaune",
+  "reponse2" : "Dans la poubelle bleue",
+  "reponse3" : "Dans la poubelle verte",
+  "valide" : "1"
+  },
+  {
+  "id": "28",
+  "title" : "En hiver on doit plutôt acheter :",
+  "category" : "forest",
+  "reponse1" : "Des cerises",
+  "reponse2" : "Des pommes",
+  "reponse3" : "Des fraises",
+  "valide" : "2"
+  },
+  {
+  "id": "29",
+  "title" : "Chaque jour, tu dois manger :",
+  "category" : "forest",
+  "reponse1" : "Du chocolat",
+  "reponse2" : "De la pizza",
+  "reponse3" : "Des fruits et des légumes",
+  "valide" : "3"
+  },
+  {
+  "id": "30",
+  "title" : "Le matin c'est mieux de boire :",
+  "category" : "forest",
+  "reponse1" : "Du lait",
+  "reponse2" : "Du soda",
+  "reponse3" : "Rien",
+  "valide" : "1"
+  },
+  {
+  "id": "31",
+  "title" : "L’après-midi, c'est mieux de :",
+  "category" : "forest",
+  "reponse1" : "Regarder la télévision",
+  "reponse2" : "Faire du sport",
+  "reponse3" : "Dormir",
+  "valide" : "2"
+  },
+  {
+  "id": "32",
+  "title" : "Une vache mange :",
+  "category" : "forest",
+  "reponse1" : "Des végétaux",
+  "reponse2" : "Des autres vaches",
+  "reponse3" : "Des oiseaux",
+  "valide" : "1"
+  },
+  {
+  "id": "33",
+  "title" : "Une vache mange environ :",
+  "category" : "forest",
+  "reponse1" : "1 kg d'herbe",
+  "reponse2" : "10 kg d'herbe",
+  "reponse3" : "70 kg d'herbe",
+  "valide" : "3"
+  },
+  {
+  "id": "34",
+  "title" : "Quel animal mange d’autres animaux ?",
+  "category" : "forest",
+  "reponse1" : "Le mouton",
+  "reponse2" : "Le loup",
+  "reponse3" : "Le lapin",
+  "valide" : "2"
+  },
+  {
+  "id": "35",
+  "title" : "Un animal herbivore mange :",
+  "category" : "forest",
+  "reponse1" : "Des végétaux",
+  "reponse2" : "De la viande",
+  "reponse3" : "Tout",
+  "valide" : "1"
+  },
+  {
+  "id": "36",
+  "title" : "L’homme est :",
+  "category" : "forest",
+  "reponse1" : "Carnivore",
+  "reponse2" : "Herbivore",
+  "reponse3" : "Omnivore",
+  "valide" : "3"
+  },
+  {
+  "id": "37",
+  "title" : "Pour aller à l'école, c’est mieux de prendre:",
+  "category" : "forest",
+  "reponse1" : "Le vélo",
+  "reponse2" : "Le bus",
+  "reponse3" : "La voiture",
+  "valide" : "1"
+  },
+  {
+  "id": "38",
+  "title" : "Trouve la tulipe",
+  "category" : "forest",
+  "reponse1" : "1",
+  "reponse2" : "2",
+  "reponse3" : "3",
+  "valide" : "2"
+  },
+  {
+  "id": "39",
+  "title" : "Comment s’appelle la personne qui cultive les plantes ?",
+  "category" : "forest",
+  "reponse1" : "Un athlète",
+  "reponse2" : "Un musicien",
+  "reponse3" : "Un horticulteur",
+  "valide" : "3"
+  },
+  {
+  "id": "40",
+  "title" : "Que mets-tu dans la poubelle jaune?",
+  "category" : "forest",
+  "reponse1" : "Des bouteilles en verre",
+  "reponse2" : "Du plastique et du carton",
+  "reponse3" : "Des épluchures",
+  "valide" : "2"
+  },
+  {
+  "id": "41",
+  "title" : "Pour demander quelque chose, tu dis :",
+  "category" : "government",
+  "reponse1" : "Merci",
+  "reponse2" : "S’il te plaît",
+  "reponse3" : "J'ai faim",
+  "valide" : "2"
+  },
+  {
+  "id": "42",
+  "title" : "Comment t'adresses-tu à un adulte que tu ne connais pas?",
+  "category" : "government",
+  "reponse1" : "Tu",
+  "reponse2" : "Vous",
+  "valide" : "2"
+  },
+  {
+  "id": "43",
+  "title" : "De quoi à t-on besoin pour vivre ensemble?",
+  "category" : "government",
+  "reponse1" : "Violence",
+  "reponse2" : "Amitié",
+  "reponse3" : "Peur",
+  "valide" : "2"
+  },
+  {
+  "id": "44",
+  "title" : "Quand un de tes camarades prend la parole en classe tu dois :",
+  "category" : "government",
+  "reponse1" : "L'écouter",
+  "reponse2" : "Te moquer",
+  "reponse3" : "Bavarder",
+  "valide" : "1"
+  },
+  {
+  "id": "45",
+  "title" : "Pour mettre en place les règles de la classe tu dois :",
+  "category" : "government",
+  "reponse1" : "Dire oui à tout",
+  "reponse2" : "Ne rien dire",
+  "reponse3" : "Donner tes idées",
+  "valide" : "3"
+},
+  {
+  "id": "46",
+  "title" : "Quel est le produit toxique ?",
+  "category" : "city",
+  "reponse1" : "",
+  "reponse2" : "",
+  "reponse3" : "",
+  "valide" : "3"
+  },
+  {
+  "id": "47",
+  "title" : "Lorsque je joue avec mes camarades :",
+  "category" : "government",
+  "reponse1" : "Je fais des passes",
+  "reponse2" : "Je garde toujours le ballon",
+  "valide" : "1"
+  },
+  {
+  "id": "48",
+  "title" : "J'ai fini d'utiliser mes ciseaux :",
+  "category" : "government",
+  "reponse1" : "Je les laisse sur ma table",
+  "reponse2" : "Je les range dans la trousse",
+  "valide" : "2"
+  },
+  {
+  "id": "49",
+  "title" : "Mon voisin me prête sa règle :",
+  "category" : "government",
+  "reponse1" : "Je lui rends rapidement",
+  "reponse2" : "Je la garde",
+  "reponse3" : "Je la casse",
+  "valide" : "1"
+  },
+  {
+  "id": "50",
+  "title" : "Ma voisine me demande un stylo :",
+  "category" : "government",
+  "reponse1" : "Je dis non",
+  "reponse2" : "Je ne réponds pas",
+  "reponse3" : "Je lui prête",
+  "valide" : "3"
+  },
+  {
+  "id": "51",
+  "title" : "Tu peux utiliser internet :",
+  "category" : "city",
+  "reponse1" : "Tout seul",
+  "reponse2" : "Avec un adulte",
+  "reponse3" : "Avec un copain",
+  "valide" : "2"
+  },
+  {
+  "id": "52",
+  "title" : "Lorsque tu es en sortie avec la classe",
+  "category" : "city",
+  "reponse1" : "Tu marches comme tu veux",
+  "reponse2" : "Tu restes en rang",
+  "valide" : "2"
+  },
+  {
+  "id": "53",
+  "title" : "Où est le passage piéton?",
+  "category" : "city",
+  "reponse1" : "",
+  "reponse2" : "",
+  "valide" : "1"
+  },
+  {
+  "id": "54",
+  "title" : "Quand peux-tu traverser?",
+  "category" : "city",
+  "reponse1" : "",
+  "reponse2" : "",
+  "valide" : "1"
+  },
+  {
+  "id": "55",
+  "title" : "Si tu es victime de violence, tu en parles :",
+  "category" : "government",
+  "reponse1" : "À ton professeur",
+  "reponse2" : "À personne",
+  "valide" : "1"
+  },
+  {
+  "id": "56",
+  "title" : "Quelle est la devise de la France ?",
+  "category" : "government",
+  "reponse1" : "Manger, dormir, ronfler",
+  "reponse2" : "Liberté, égalité, fraternité",
+  "valide" : "2"
+  },
+  {
+  "id": "57",
+  "title" : "Quel est l'hymne national de la France ?",
+  "category" : "government",
+  "reponse1" : "La strasbourgeoise",
+  "reponse2" : "La lyonnaise",
+  "reponse3" : "La marseillaise",
+  "valide" : "3"
+  },
+  {
+  "id": "58",
+  "title" : "Quand tu montes en voiture :",
+  "category" : "city",
+  "reponse1" : "Tu te mets devant",
+  "reponse2" : "Tu t'attaches",
+  "reponse3" : "Tu embêtes le conducteur",
+  "valide" : "2"
+  },
+  {
+  "id": "59",
+  "title" : "Quel est le drapeau de la France ?",
+  "category" : "government",
+  "reponse1" : "",
+  "reponse2" : "",
+  "reponse3" : "",
+  "valide" : "2"
+  },
+  {
+  "id": "60",
+  "title" : "Qui est le président de la république?",
+  "category" : "government",
+  "reponse1" : "Nicolas Sarkozy",
+  "reponse2" : "Ségolène Royal",
+  "reponse3" : "François Hollande",
+  "valide" : "3"
+  },
+  {
+  "id": "61",
+  "title" : "Pour traverser un passage piéton :",
+  "category" : "city",
+  "reponse1" : "Tu fonces",
+  "reponse2" : "Tu regardes à gauche puis à droite et tu traverses calmement",
+  "valide" : "2"
+  },
+  {
+  "id": "62",
+  "title" : "La classe est en désordre :",
+  "category" : "government",
+  "reponse1" : "Je reste assis",
+  "reponse2" : "J'aide à ranger",
+  "reponse3" : "Je mange mon goûter",
+  "valide" : "2"
+  },
+  {
+  "id": "63",
+  "title" : "Lorsque tu prends l'autocar :",
+  "category" : "city",
+  "reponse1" : "Tu restes debout",
+  "reponse2" : "Je trouve un siège et j'attache ma ceinture",
+  "valide" : "2"
+  },
+  {
+  "id": "64",
+  "title" : "Qu’as-tu besoin pour faire du vélo en toute sécurité?",
+  "category" : "city",
+  "reponse1" : "Une casquette",
+  "reponse2" : "Un casque",
+  "reponse3" : "Une chemise",
+  "valide" : "2"
+  },
+  {
+  "id": "65",
+  "title" : "Pour retrouver mes affaires :",
+  "category" : "government",
+  "reponse1" : "Je range ma chambre",
+  "reponse2" : "Je laisse tout trainer",
+  "reponse2" : "Maman ou Papa le fera",
+  "valide" : "1"
+  },
+  {
+  "id": "66",
+  "title" : "Quel est le numéro de la Police ?",
+  "category" : "city",
+  "reponse1" : "Le 18",
+  "reponse2" : "Le 17",
+  "valide" : "2"
+  },
+  {
+  "id": "67",
+  "title" : "Papa fait un gâteau :",
+  "category" : "government",
+  "reponse1" : "Je le regarde faire",
+  "reponse2" : "Je regarde la TV",
+  "reponse3" : "Je l'aide",
+  "valide" : "3"
+  },
+  {
+  "id": "68",
+  "title" : "Il est plus prudent de rouler :",
+  "category" : "city",
+  "reponse1" : "Sur le trottoir",
+  "reponse2" : "Sur la route",
+  "reponse3" : "Sur la piste cyclable",
+  "valide" : "3"
+  },
+  {
+  "id": "69",
+  "title" : "Je suis libre et :",
+  "category" : "government",
+  "reponse1" : "Je fais ce que je veux",
+  "reponse2" : "Je respecte les autres",
+  "reponse3" : "Je n'aide personne",
+  "valide" : "2"
+  },
+  {
+  "id": "70",
+  "title" : "Lorsque ton camarade se blesse dans la cour, qui appelles-tu?",
+  "category" : "city",
+  "reponse1" : "Un autre camarade",
+  "reponse2" : "Un professeur",
+  "valide" : "2"
+  },
+  {
+  "id": "71",
+  "title" : "À la piscine, je dois avoir :",
+  "category" : "city",
+  "reponse1" : "Mes lunettes",
+  "reponse2" : "Mon tuba",
+  "reponse3" : "Mes brassards",
+  "valide" : "3"
+  },
+  {
+  "id": "72",
+  "title" : "Lorsque le four est chaud :",
+  "category" : "city",
+  "reponse1" : "Tu mets tes mains dessus",
+  "reponse2" : "Tu n'y touches pas",
+  "valide" : "2"
+  },
+  {
+  "id": "73",
+  "title" : "Lorsque je suis avec mes amis :",
+  "category" : "government",
+  "reponse1" : "Je parle tout le temps",
+  "reponse2" : "Tout le monde peut parler",
+  "reponse3" : "Je ne parle pas",
+  "valide" : "2"
+  },
+  {
+  "id": "74",
+  "title" : "Pour faire du roller :",
+  "category" : "city",
+  "reponse1" : "Je n'ai besoin de rien",
+  "reponse2" : "Je mets des protections",
+  "valide" : "2"
+  },
+  {
+  "id": "75",
+  "title" : "Tu entends la sirène des pompiers :",
+  "category" : "city",
+  "reponse1" : "Le bonhomme est vert, tu traverses",
+  "reponse2" : "Tu t'arrêtes même si le bonhomme est vert",
+  "valide" : "2"
+  },
+  {
+  "id": "76",
+  "title" : "Que signifie ce panneau ?",
+  "category" : "city",
+  "reponse1" : "Tu dois t'arrêter",
+  "reponse2" : "Tu continues sans t'arrêter",
+  "valide" : "1"
+  },
+  {
+  "id": "77",
+  "title" : "Si on te frappe, qui peux-tu appeler?",
+  "category" : "government",
+  "reponse1" : "Allo enfance en danger No 119",
+  "reponse2" : "SOS sans abris No 115",
+  "valide" : "1"
+  },
+  {
+  "id": "78",
+  "title" : "Que signifie ce panneau?",
+  "category" : "city",
+  "reponse1" : "Interdit aux vélos",
+  "reponse2" : "Obligatoire pour les vélos",
+  "valide" : "2"
+  },
+  {
+  "id": "79",
+  "title" : "Pour te ballader la nuit",
+  "category" : "city",
+  "reponse1" : "Tu t'habilles en noir",
+  "reponse2" : "Tu portes des bandes retro réfléchissantes",
+
+  "valide" : "2"
+  },
+  {
+  "id": "80",
+  "title" : "Ta maman fait la cuisine",
+  "category" : "city",
+  "reponse1" : "Tu vas jouer près du four",
+  "reponse2" : "Tu joues dans une autre pièce",
+  "valide" : "2"
+  }
+  ]
